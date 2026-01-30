@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+  <link rel="stylesheet" href="probar.css">
+  <title>Mis Compras</title>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>COAST</h1>
+  </header>
+
+  <!-- NAV -->
+  <div class="partedearriba">
+    <div class="izquierda">
+      <div class="menu">
+        <span class="material-symbols-outlined">menu</span>
+      </div>
+
+      <div class="lupita">
+        <input type="text" placeholder="Buscar">
+        <button>
+          <span class="material-symbols-outlined">search</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="derecha">
+      <a href="#">
+        <span class="material-symbols-outlined">person</span>
+      </a>
+
+      <button class="volver">
+        <span class="material-symbols-outlined">arrow_back</span>
+        Volver al Inicio
+      </button>
+    </div>
+  </div>
+
+  <!-- FILTROS -->
+  <div class="filtros">
+    <button class="activo">Todos</button>
+    <button>Entregados</button>
+    <button>En camino</button>
+    <button>Cancelados</button>
+  </div>
+
+  <!-- CONTENIDO -->
+  <main class="contenedor">
+    <div class="card">
+      <img src="img/1.jpg" alt="">
+      <div class="info">
+        <h3>Top Shore</h3>
+        <p>Compra realizada el 05/10/2025</p>
+        <span class="estado camino">En camino</span>
+      </div>
+      <div class="precio">$25000</div>
+    </div>
+
+    <div class="card">
+      <img src="img/2.jpg" alt="">
+      <div class="info">
+        <h3>Body Bay</h3>
+        <p>Compra realizada el 01/10/2025</p>
+        <span class="estado entregado">Entregado</span>
+      </div>
+      <div class="precio">$30000</div>
+    </div>
+
+    <div class="card">
+      <img src="img/3.jpg" alt="">
+      <div class="info">
+        <h3>Top Pearl</h3>
+        <p>Compra realizada el 29/09/2025</p>
+        <span class="estado cancelado">Cancelado</span>
+      </div>
+      <div class="precio">$24000</div>
+    </div>
+
+    <div class="card">
+      <img src="img/4.jpg" alt="">
+      <div class="info">
+        <h3>Top Shelly</h3>
+        <p>Compra realizada el 25/09/2025</p>
+        <span class="estado entregado">Entregado</span>
+      </div>
+      <div class="precio">$32000</div>
+    </div>
+  </main>
+
+  <footer>
+    © 2024 Coast. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>

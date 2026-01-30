@@ -1,0 +1,124 @@
+* {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1{
+  font-weight: 700;
+  padding: 5px;
+    padding-top: 10px;
+    padding-bottom: 5px;
+    text-align: center;
+    background: white;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    font-size: 46px;
+}
+body {
+    font-family: Arial;
+    padding: 10px;
+    background: #ffffff;
+    padding-top: 40px; 
+}
+
+.partedearriba {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    padding: 10px 10px;
+    position: fixed;
+    width: 100%;
+    top: 100px;
+    left: -10px;
+    z-index: 3;
+    gap: 40px;
+    margin-left: 15px;
+    margin-right: 30px;
+
+}
+
+.partedearriba a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+.partedearriba a:hover {
+    color: rgb(145, 111, 67);
+}
+
+.menu:hover{
+    color: #6a3c22;
+}
+
+.menu~ .lupita{ 
+    left: 0;
+}
+
+.menu{
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    font-size: 24px;
+}
+
+
+.lupita{
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border: 1px solid #000000;
+    border-radius: 25px;
+    padding: 1px 15px;
+    transition: all 0.3s ease;
+}
+
+
+.lupita input {
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 8px 10px;
+    width: 150px;
+    font-size: 14px;
+    transition: width 0.3s ease;
+}
+
+.lupita button {
+    background: #ffffff;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lupita button:hover {
+    background: #e0e0e0;
+}
+
+.lupita .material-symbols-outlined {
+    font-size: 20px;
+    color: #555;
+}
+
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background: #f1f1f1;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+

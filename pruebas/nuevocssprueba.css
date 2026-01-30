@@ -1,0 +1,250 @@
+/* ================= VARIABLES ================= */
+:root {
+  --black: #000;
+  --gray: #6b7280;
+  --bg: #f9fafb;
+  --border: #e5e7eb;
+
+  --entregado: rgb(145,111,67);
+  --encamino: rgb(193,150,143);
+  --cancelado: rgb(160,160,160);
+}
+
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DM Sans", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--black);
+  padding-top: 160px;
+  padding-bottom: 70px;
+}
+
+/* ================= HEADER ================= */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 90px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.header h1 {
+  font-size: 44px;
+  font-weight: 700;
+}
+
+/* ================= TOP NAV ================= */
+.topnav {
+  position: fixed;
+  top: 90px;
+  width: 100%;
+  height: 70px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  z-index: 9;
+}
+
+.topnav-left,
+.topnav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu-btn {
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.searchbar {
+  display: flex;
+  align-items: center;
+  border: 1px solid black;
+  border-radius: 999px;
+  padding: 6px 16px;
+  gap: 8px;
+}
+
+.searchbar input {
+  border: none;
+  outline: none;
+  width: 180px;
+  font-size: 14px;
+}
+
+.searchbar button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.topnav-right a {
+  font-size: 26px;
+  color: black;
+  text-decoration: none;
+}
+
+.checkout-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ================= FILTROS ================= */
+.filtros {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  background: white;
+  border-bottom: 1px solid var(--border);
+}
+
+.filtros button {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: none;
+  background: #f3f4f6;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.filtros button.activo {
+  background: black;
+  color: white;
+}
+
+/* ================= LISTA ================= */
+#lista-pedidos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.pedido {
+  background: white;
+  max-width: 720px;
+  margin: auto;
+  padding: 16px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.pedido img {
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.info {
+  flex: 1;
+}
+
+.info h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.info h3 a {
+  text-decoration: none;
+  color: black;
+}
+
+.info p {
+  font-size: 14px;
+  color: var(--gray);
+  margin-top: 2px;
+}
+
+.estado {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+}
+
+.estado.entregado { background: var(--entregado); }
+.estado.en-camino { background: var(--encamino); }
+.estado.cancelado { background: var(--cancelado); }
+
+.total {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: white;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  position: fixed;
+  top: 160px;
+  left: -260px;
+  width: 240px;
+  height: 100%;
+  background: white;
+  padding: 15px;
+  transition: 0.3s;
+  border-right: 1px solid var(--border);
+}
+
+#menu-toggle:checked ~ .sidebar {
+  left: 0;
+}
+
+.sidebar-links ul {
+  list-style: none;
+}
+
+.sidebar-links a,
+.collection-btn {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+}
+
+.sublist {
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.3s;
+  padding-left: 10px;
+}
+
+#collection-toggle:checked ~ .sidebar .sublist {
+  max-height: 300px;
+}

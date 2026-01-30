@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <title>Mis Compras</title>
+  <link rel="stylesheet" href="nuevocssprueba.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>COAST</h1>
+    </div>
+
+    <input type="checkbox" id="menu-toggle" hidden>
+    <input type="checkbox" id="collection-toggle" hidden>
+
+    <div class="topnav">
+        <div class="topnav-left">
+            <label for="menu-toggle" class="menu-btn">
+                <span class="material-symbols-outlined">menu</span>
+            </label>
+            
+            <div class="searchbar">
+
+                <input type="search" placeholder="Buscar">
+                <button><span class="material-symbols-outlined">search</span></button>
+
+            </div>
+        </div>
+        
+        <div class="topnav-right">
+            
+            <a href="../login - sign in/Login.html"><span class="material-symbols-outlined">account_circle</span></a>
+            
+            <button class="checkout-btn" onclick="window.location.href= '../Pag Principal/PPrincipal.html'">
+              <span class="material-symbols-outlined">arrow_back</span>
+              Volver al Inicio
+            </button>
+
+        </div>
+    </div>
+    
+    
+    <aside class="sidebar">
+        <div class="sidebar-links">
+            <ul>
+                <li><a href="../Pag Principal/PPrincipal.html">Inicio</a></li>
+                <li><a href="../Catalogo/Catalogo.html">New In</a></li>
+                
+                <li>
+                    <label for="collection-toggle" class="collection-btn">
+                        Collection <span class="material-symbols-outlined">expand_more</span>
+                    </label>
+                    <ul class="sublist">
+                        <li><a href="#">Bodies y Tops</a></li>
+                        <li><a href="#">Polleras y Shorts</a></li>
+                        <li><a href="#">Vestidos</a></li>
+                        <li><a href="#">Accesorios</a></li>
+                        <li><a href="#">Merch</a></li>
+                    </ul>
+                </li>
+                
+                <li><a href="#">Sale</a></li>
+                <li><a href="#">Notificaciones</a></li>
+                
+                <div class="menu-separator">
+                    <h4>Account</h4>
+                </div>
+                <li><a href="../miscompras/miscompras.html">Mis Compras</a></li>
+                <li><a href="../login - sign in/Login.html"><span class="material-symbols-outlined">account_circle</span>Perfil</a></li>
+                <li><a href="#"><span class="material-symbols-outlined">logout</span>Logout</a></li>
+            </ul>
+        </div>
+    </aside>
+
+  <div class="filtros">
+    <button class="activo" onclick="filtrar('todos')">Todos</button>
+    <button onclick="filtrar('entregado')">Entregados</button>
+    <button onclick="filtrar('en-camino')">En camino</button>
+    <button onclick="filtrar('cancelado')">Cancelados</button>
+  </div>
+
+  <div id="lista-pedidos">
+    <div class="pedido" data-estado="en-camino">
+        <img src="top1.jpeg" alt="Top Shore">
+        <div class="info">
+          <h3><a href="..\Detalles\detalles.html">Top Shore</a></h3>
+          <p>Compra realizada el 05/10/2025</p>
+          <span class="estado en-camino">En camino</span>
+        </div>
+        <div class="total">$25000</div>
+    </div>
+
+    <div class="pedido" data-estado="entregado">
+        <img src="top2.jpeg" alt="Body Bay">
+        <div class="info">
+          <h3><a href="..\Detalles\detalles.html">Body Bay</a></h3>
+          <p>Compra realizada el 01/10/2025</p>
+          <span class="estado entregado">Entregado</span>
+        </div>
+        <div class="total">$30000</div>
+    </div>
+
+    <div class="pedido" data-estado="cancelado">
+        <img src="top3.webp" alt="Top Pearl">
+        <div class="info">
+          <h3><a href="..\Detalles\detalles.html">Top Pearl</a></h3>
+          <p>Compra realizada el 29/09/2025</p>
+          <span class="estado cancelado">Cancelado</span>
+        </div>
+        <div class="total">$24000</div>
+    </div>
+
+    <div class="pedido" data-estado="entregado">
+        <img src="top4.webp" alt="Top Shelly">
+        <div class="info">
+          <h3><a href="..\Detalles\detalles.html">Top Shelly</a></h3>
+          <p>Compra realizada el 25/09/2025</p>
+          <span class="estado entregado">Entregado</span>
+        </div>
+        <div class="total">$32000</div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer">
+      <p>© 2024 Coast. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="miscomprasprue.js"></script>
+</body>
+</html>
